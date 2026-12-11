@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4b0717">
+<title>Happy Birthday, Sayang ❤️</title>
+<style>
+:root{--wine:#4b0717;--red:#8d1735;--rose:#d94b69;--gold:#e8c68b;--cream:#fff1e9;--muted:#e8cbd0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#25030d;color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 20%,#7e1731 0,#3c0718 45%,#16020a 100%)}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}.petal{position:absolute;top:-30px;color:#f3a4b1;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(80px,110vh,0) rotate(540deg)}}
+section{min-height:100vh;padding:76px 20px;display:flex;align-items:center;justify-content:center;position:relative}
+.wrap{width:min(760px,100%);margin:auto;text-align:center}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1,h2{font-weight:400;margin:14px 0;color:#fff0e7}h1{font-size:clamp(42px,9vw,76px);font-style:italic}h2{font-size:clamp(34px,7vw,54px);font-style:italic}
+p{line-height:1.8;color:var(--muted);font-size:16px}
+.script{font-style:italic;color:var(--gold)}
+.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#9d2945,#5b0a20);color:white;padding:13px 24px;border-radius:30px;letter-spacing:1px;cursor:pointer;font-size:13px;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px #0006}
+#intro{background:linear-gradient(180deg,#4a0719aa,#21030dcc),radial-gradient(circle at center,#a12c49,#26040e)}
+.envelope{width:230px;height:150px;margin:42px auto 25px;position:relative;cursor:pointer;filter:drop-shadow(0 18px 18px #0008);transition:.4s}
+.env-back{position:absolute;inset:0;background:#6e102b;border:1px solid #d9a96d;border-radius:5px}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#a62b4a,#681026);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:5px}
+.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#c34b65,#7c1732);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s;z-index:3}
+.seal{position:absolute;z-index:4;top:58px;left:calc(50% - 19px);width:38px;height:38px;border-radius:50%;background:radial-gradient(circle,#f5dba8,#a77b40);color:#651126;display:grid;place-items:center;font-size:20px}
+.envelope.open .env-flap{transform:rotateX(180deg)}.envelope.open{transform:translateY(18px)}
+.hint{font:12px Arial,sans-serif;letter-spacing:2px;color:#f4d5c7}
+.panel{background:linear-gradient(145deg,#671329aa,#310817cc);border:1px solid #d8a96c55;border-radius:22px;padding:28px;box-shadow:0 20px 60px #0005}
+.calendar{max-width:390px;margin:25px auto;background:#7d1b37;border-radius:18px;padding:22px 20px;box-shadow:0 15px 35px #0005}
+.month{font-size:36px;font-style:italic;color:#ffe6d3;margin:4px 0 20px}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;font:13px Arial,sans-serif}.days span{padding:8px 0}.days .dow{color:var(--gold);font-weight:bold}.days .special{background:#f4d7a0;color:#5b1023;border-radius:50%;font-weight:bold;box-shadow:0 0 18px #f5d9a477}
+.musicbox{display:flex;align-items:center;gap:15px;text-align:left;max-width:430px;margin:25px auto;padding:14px;border-radius:14px;background:#260713;border:1px solid #d8a96c55}
+.disc{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#e6bd80 0 8%,#35101e 9% 18%,#a32b4a 19% 22%,#210812 23% 100%);animation:spin 5s linear infinite;animation-play-state:paused}
+.disc.play{animation-play-state:running}@keyframes spin{to{transform:rotate(360deg)}}
+.musictext{flex:1}.musictext strong{display:block;color:#fff0e5;font-weight:normal}.musictext small{color:#cdaeb5;font:11px Arial}
+input[type=file]{display:none}.upload{font:11px Arial;color:var(--gold);cursor:pointer;text-decoration:underline}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:28px auto;max-width:560px}
+.photo{min-height:190px;background:#fff0e7;color:#511326;padding:10px 10px 26px;transform:rotate(-2deg);box-shadow:0 8px 22px #0007;position:relative}
+.photo:nth-child(2){transform:rotate(2deg)}.photo:nth-child(3){transform:rotate(1deg)}.photo:nth-child(4){transform:rotate(-1deg)}
+.photo img{width:100%;height:160px;object-fit:cover;background:linear-gradient(135deg,#8d2945,#f0b5b9)}
+.photo span{font:12px Georgia;color:#67233a;display:block;margin-top:7px}
+.uploadphotos{margin-top:5px}
+.cake{font-size:100px;filter:drop-shadow(0 10px 12px #0006);animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px)}}
+.letter{max-width:560px;margin:24px auto;text-align:left;background:#fff0e5;color:#5a1b2c;padding:30px 28px;border-radius:4px;box-shadow:0 15px 35px #0006;position:relative}
+.letter:before{content:"";position:absolute;inset:8px;border:1px solid #b98a76;pointer-events:none}
+.letter p{color:#63263a;font-size:15px;line-height:1.9;position:relative}
+.letter .sign{font-style:italic;color:#8d1735;font-size:23px;text-align:right}
+.moon{font-size:78px;filter:drop-shadow(0 0 25px #f1c8a8)}
+footer{padding:25px;text-align:center;color:#bd8c98;font:11px Arial;letter-spacing:2px}
+@media(max-width:480px){section{padding:65px 17px}.panel{padding:22px 16px}.gallery{gap:10px}.photo{min-height:150px}.photo img{height:125px}.letter{padding:25px 20px}}
+</style>
+</head>
+<body>
+<div id="petals"></div>
+<section id="intro">
+ <div class="wrap">
+  <div class="eyebrow">A little surprise, made with love</div>
+  <h1>For You, <span class="script">Sayang</span></h1>
+  <p>Ada sesuatu yang ingin aku sampaikan di hari istimewamu…</p>
+  <div class="envelope" id="env" role="button" tabindex="0" aria-label="Buka amplop">
+   <div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div><div class="seal">♥</div>
+  </div>
+  <div class="hint" id="hint">TAP TO OPEN</div>
+  <p style="font-size:12px;margin-top:38px">A small page, with a very big love.</p>
+ </div>
+</section>
+<section id="calendar">
+ <div class="wrap">
+  <div class="eyebrow">The day my favorite person was born</div>
+  <h2>December <span class="script">Eleven</span></h2>
+  <p>Hari yang selalu punya tempat istimewa di hatiku.</p>
+  <div class="calendar">
+   <div class="month">December 2026</div>
+   <div class="days" id="days"></div>
+  </div>
+  <p class="script">Happy birthday, Sayang. ♥</p>
+  <button class="btn" onclick="go('music')">Continue our little story</button>
+ </div>
+</section>
+<section id="music">
+ <div class="wrap">
+  <div class="eyebrow">A song for this moment</div><h2>Press play, <span class="script">my love</span></h2>
+  <p>Karena ada lagu yang rasanya seperti sedang bercerita tentang kita.</p>
+  <div class="musicbox">
+   <div class="disc" id="disc"></div>
+   <div class="musictext"><strong>Our little soundtrack</strong><small>Pilih lagu favoritmu untuk diputar</small><br><label class="upload" for="audioFile">Pilih file musik</label></div>
+   <button class="btn" id="play" style="padding:10px 14px">▶</button>
+  </div>
+  <input type="file" id="audioFile" accept="audio/*"><audio id="audio" loop></audio>
+  <p style="font-size:12px">Musik akan diputar setelah kamu memilih file audio dari perangkat.</p>
+  <button class="btn" onclick="go('memories')">Next ♥</button>
+ </div>
+</section>
+<section id="memories">
+ <div class="wrap">
+  <div class="eyebrow">Little moments, big memories</div><h2>Today is all about <span class="script">you</span></h2>
+  <p>Beberapa ruang kecil untuk menyimpan kenangan paling berarti.</p>
+  <div class="gallery" id="gallery">
+   <div class="photo"><img alt="Foto kenangan 1"><span>Our favorite moment</span></div>
+   <div class="photo"><img alt="Foto kenangan 2"><span>A memory to keep</span></div>
+   <div class="photo"><img alt="Foto kenangan 3"><span>Just us</span></div>
+   <div class="photo"><img alt="Foto kenangan 4"><span>My happy place</span></div>
+  </div>
+  <label class="btn uploadphotos" for="photoFiles">＋ Tambahkan foto kalian</label>
+  <input type="file" id="photoFiles" accept="image/*" multiple>
+  <p style="font-size:12px">Pilih foto dari perangkatmu; foto akan tampil di halaman ini.</p>
+  <button class="btn" onclick="go('cake')">One more surprise</button>
+ </div>
+</section>
+<section id="cake">
+ <div class="wrap">
+  <div class="eyebrow">Make a wish</div><h2>One more year of <span class="script">you</span></h2>
+  <div class="cake">🎂</div>
+  <p>Semoga semua hal baik menemukan jalan menuju hidupmu.<br>Jangan lupa buat satu harapan, Sayang.</p>
+  <button class="btn" onclick="this.textContent='Your wish is safe with the universe ♥';this.disabled=true">I made a wish ♥</button>
+  <p style="margin-top:30px"><button class="btn" onclick="go('letter')">Open your letter</button></p>
+ </div>
+</section>
+<section id="letter">
+ <div class="wrap">
+  <div class="eyebrow">A little letter, from my heart</div><h2>For my <span class="script">Sayang</span></h2>
+  <div class="letter">
+   <p>Happy birthday, Sayang. ❤️</p>
+   <p>Di hari spesialmu ini, aku cuma ingin kamu tahu betapa bersyukurnya aku karena kamu hadir dalam hidupku. Terima kasih sudah menjadi seseorang yang membuat hari-hariku terasa lebih hangat, yang menghadirkan senyum di tengah lelah, dan yang membuat hal-hal sederhana terasa begitu berarti.</p>
+   <p>Aku mungkin tidak selalu pandai mengungkapkan isi hati. Tapi percayalah, aku selalu berharap yang terbaik untukmu. Semoga langkahmu dimudahkan, impianmu satu per satu menjadi nyata, kesehatan dan kebahagiaan selalu menyertaimu.</p>
+   <p>Semoga kita masih punya banyak waktu untuk tertawa bersama, menciptakan cerita baru, saling menjaga, dan melewati hari-hari dengan penuh cinta. Hari ini adalah tentang kamu, tentang seseorang yang begitu berarti bagiku.</p>
+   <p>I love you so much. Stay happy, stay healthy, and never forget how precious you are. ❤️</p>
+   <div class="sign">With all my love ♥</div>
+  </div>
+  <button class="btn" onclick="go('ending')">One last thing…</button>
+ </div>
+</section>
+<section id="ending">
+ <div class="wrap">
+  <div class="moon">🌙</div>
+  <div class="eyebrow">My wish for you</div><h1>Always be <span class="script">happy</span></h1>
+  <p>Di antara banyak hal indah di dunia ini,<br>semoga kamu selalu menemukan alasan untuk tersenyum.</p>
+  <h2 style="font-size:38px">Happy Birthday, Sayang ♥</h2>
+  <p class="script">Today, tomorrow, and all the days after.</p>
+  <button class="btn" onclick="go('intro')">Replay our little story ↺</button>
+ </div>
+</section>
+<footer>MADE WITH LOVE ♥ JUST FOR YOU</footer>
+<script>
+const env=document.getElementById('env');
+function openEnv(){env.classList.add('open');document.getElementById('hint').textContent='A SURPRISE JUST FOR YOU ♥';setTimeout(()=>go('calendar'),1100)}
+env.addEventListener('click',openEnv);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnv()}});
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+const days=document.getElementById('days');['S','M','T','W','T','F','S'].forEach(d=>{let s=document.createElement('span');s.className='dow';s.textContent=d;days.appendChild(s)});
+for(let i=0;i<2;i++){let s=document.createElement('span');days.appendChild(s)}
+for(let d=1;d<=31;d++){let s=document.createElement('span');s.textContent=d;if(d===11)s.className='special';days.appendChild(s)}
+const audio=document.getElementById('audio'),play=document.getElementById('play'),disc=document.getElementById('disc');
+document.getElementById('audioFile').addEventListener('change',e=>{let f=e.target.files[0];if(f){audio.src=URL.createObjectURL(f);audio.play().then(()=>{play.textContent='Ⅱ';disc.classList.add('play')}).catch(()=>{});}});
+play.addEventListener('click',()=>{if(!audio.src){document.getElementById('audioFile').click();return}if(audio.paused){audio.play();play.textContent='Ⅱ';disc.classList.add('play')}else{audio.pause();play.textContent='▶';disc.classList.remove('play')}});
+document.getElementById('photoFiles').addEventListener('change',e=>{let files=[...e.target.files].slice(0,8),gallery=document.getElementById('gallery');files.forEach((f,i)=>{let url=URL.createObjectURL(f),img;if(i<4){img=gallery.children[i].querySelector('img');img.src=url}else{let card=document.createElement('div');card.className='photo';img=document.createElement('img');img.alt='Foto kenangan';card.appendChild(img);let cap=document.createElement('span');cap.textContent='A memory to keep';card.appendChild(cap);gallery.appendChild(card);img.src=url}})});
+for(let i=0;i<24;i++){let p=document.createElement('span');p.className='petal';p.textContent=Math.random()>.5?'✿':'♥';p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(10+Math.random()*13)+'px';document.getElementById('petals').appendChild(p)}
+</script>
+</body></html>
